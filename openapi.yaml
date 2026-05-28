@@ -1,0 +1,35 @@
+openapi: "3.0.3"
+info:
+  title: "Trade Service"
+  version: "1.0.0"
+servers:
+  - url: "http://localhost:8090"
+paths:
+  "/trades":
+    get:
+      summary: "  /trades           List all trades"
+      responses:
+        "200":
+          description: OK
+    post:
+      summary: " /trades           Create a trade"
+      responses:
+        "200":
+          description: OK
+  "/trades/{id}":
+    get:
+      summary: "  /trades/{id}      Get trade by ID"
+      responses:
+        "200":
+          description: OK
+    delete:
+      summary: "     Delete a trade"
+      responses:
+        "200":
+          description: OK
+  "/trades/{id}/pnl":
+    get:
+      summary: "  /trades/{id}/pnl  Calculate P&L for trade"
+      responses:
+        "200":
+          description: OK
